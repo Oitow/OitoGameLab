@@ -1,4 +1,8 @@
-# Status — 2026-11-11
+# Status — 2026-12-02
+
+## ROOTBOUND · 2026-12-02
+
+A standalone first-person, mobile-first survival experiment lives at [prototypes/rootbound](../prototypes/rootbound/index.html). It combines deterministic 192 m terrain with editable heightfield digging and filling, resource collection, campfire/floor/wall building, a resonance pulse that reveals buried crystal, and local saves. Instanced trees/rocks/ground cover and an in-game FPS/draw-call diagnostic aim for low overhead. This is a finite **heightfield** only: no voxel caves, tunnel overhangs, planet streaming, full physics or combat yet. JavaScript syntax and DOM-ID checks passed; GPU/browser interaction, real Android input and 60 FPS are unverified. Older demos/engine unchanged.
 
 ## Tree Lab · 2026-11-26
 
